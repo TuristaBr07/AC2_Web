@@ -1,0 +1,22 @@
+<h3>Cadastrar Nova Tarefa</h3>
+
+<form (ngSubmit)="adicionar()" class="d-grid gap-2" style="max-width:420px">
+  <input
+    class="form-control"
+    [(ngModel)]="titulo"
+    name="titulo"
+    placeholder="Título da tarefa"
+    required
+  >
+  <input
+    class="form-control"
+    [(ngModel)]="descricao"
+    name="descricao"
+    placeholder="Descrição (opcional)"
+  >
+  <button class="btn btn-primary" type="submit">Cadastrar</button>
+</form>
+
+<div class="mt-3">
+  <a routerLink="/lista">Ver lista de tarefas</a>
+</div>
